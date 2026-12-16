@@ -1,8 +1,8 @@
 // archivo del pm, edita tus datos aca sin tocar el resto
 window.TARJETAS.push({
-  nombre: "Nombre del PM",
+  nombre: "Vladimir Viale",
   rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
+  descripcion: "Creé el repositorio del equipo, configuré la rama devs y el flujo de Pull Requests, y coordino y reviso los cambios.",
   avatar: "🧭",
   esPM: true
 });
