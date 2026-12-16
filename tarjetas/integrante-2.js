@@ -2,6 +2,7 @@
 window.TARJETAS.push({
   nombre: "Malena Rodriguez Barrio",
   rol: "PM",
-  descripcion: ".",
-  avatar: "🚀"
+  descripcion: "Coordinación del equipo y reviso los pull requests",
+  avatar: "🤖",
+  esPM: true
 });
