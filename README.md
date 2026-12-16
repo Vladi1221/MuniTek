@@ -1,9 +1,7 @@
-# MuniTek
-Gestor de datos para Municipios
 
-## Grupo 00 · Nombre del Equipo
+## Grupo 01 · Fundacion pescar
 
-Breve descripción del equipo y del proyecto integrador que están desarrollando.
+Sistema de gestion de turnos para un software Municipal.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
 - `tarjetas/pm.js` → **Nombre del PM**
