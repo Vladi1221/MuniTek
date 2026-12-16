@@ -6,4 +6,4 @@ window.TARJETAS.push({
   avatar: "💻"
 });
 
-//Candela Paiz
+// Esta tarjeta pertenece a Candela.
