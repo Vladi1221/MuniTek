@@ -1,7 +1,7 @@
 /* colores base de la pagina, cambien estos valores para darle estilo al grupo */
 :root {
-  --color-primario: #1f288c;   /* color principal del header */
-  --color-acento: #fd7202;     /* color de botones y bordes */
+  --color-primario: #2dc6c9;   /* color principal del header */
+  --color-acento: color(srgb 0.1 0.05 0.36 / 0.86);     /* color de botones y bordes */
   --color-fondo: #f4f5f7;      /* fondo de la pagina */
   --color-tarjeta: #ffffff;    /* fondo de las tarjetas */
   --color-texto: #1a1a1a;      /* texto principal */
@@ -22,7 +22,7 @@ body {
 }
 
 .hero {
-  background: linear-gradient(135deg, #0e2656, var(--color-primario));
+  background: linear-gradient(135deg, #e3e5e9, #1f1f8c);
   color: #ffffff;
   text-align: center;
   padding: 56px 24px;
@@ -40,8 +40,14 @@ body {
 }
 
 .hero h1 {
+  font-family: "Chakra Petch", sans-serif;
   font-size: clamp(28px, 4vw, 44px);
   margin-bottom: 10px;
+}
+
+h2 {
+    font-family: "Chakra Petch", sans-serif;
+
 }
 
 .subtitle {
@@ -118,7 +124,7 @@ body {
 
 .integrante h3 {
   font-size: 19px;
-  color: var(--color-primario);
+  color: #3e3d3d;
   margin-bottom: 4px;
 }
 
@@ -126,7 +132,7 @@ body {
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
-  color: var(--color-acento);
+  color: var(--color-primario);
   text-transform: uppercase;
   margin-bottom: 10px;
 }
