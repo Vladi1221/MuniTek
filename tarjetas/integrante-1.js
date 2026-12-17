@@ -3,7 +3,8 @@ window.TARJETAS.push({
   nombre: "Candela Paiz",
   rol: "frontend",
   descripcion: "Desarrollo frontend y diseño de interfaces para MuniTek.",
-  avatar: "💻"
+  avatar: "💻",
+  github: "https://github.com/CandelaOpaiz"
 });
 
 // Esta tarjeta pertenece a Candela.
