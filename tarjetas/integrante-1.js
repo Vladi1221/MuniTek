@@ -1,7 +1,9 @@
 // archivo del integrante 1, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 1",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-1 y subilo con un PR.",
+  nombre: "Candela Paiz",
+  rol: "frontend",
+  descripcion: "Desarrollo frontend y diseño de interfaces para MuniTek.",
   avatar: "💻"
 });
+
+// Esta tarjeta pertenece a Candela.

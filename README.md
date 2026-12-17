@@ -1,15 +1,14 @@
+# Grupo 01 · MuniTek
 
-## Grupo 01 · Fundacion pescar
+Gestor de datos para Municipios
 
-Sistema de gestion de turnos para un software Municipal.
+## Asignación de tarjetas
 
-## Asignación de tarjetas (Cero Merge Conflicts)
-- `tarjetas/pm.js` → **Nombre del PM**
-- `tarjetas/integrante-1.js` → **Nombre Integrante 1**
-- `tarjetas/integrante-2.js` → **Nombre Integrante 2**
-- `tarjetas/integrante-3.js` → **Nombre Integrante 3**
-- `tarjetas/integrante-4.js` → **Nombre Integrante 4**
-- `tarjetas/integrante-5.js` → **Nombre Integrante 5**
+- `tarjetas/pm.js` → **Vladimir Viale, Luana Pedrozo y Malena Rodriguez Barrio** (PM)
+- `tarjetas/integrante-3.js` → **Santiago Muñoz**
+- `tarjetas/integrante-ivo.js` → **Ivo**
+- `tarjetas/integrante-Jonathan.js` → **Jonathan**
 
 ## Cómo ver la página
+
 Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
