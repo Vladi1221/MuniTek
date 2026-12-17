@@ -2,7 +2,7 @@
 window.TARJETAS.push({
   nombre: "Candela Paiz",
   rol: "frontend",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-1 y subilo con un PR.",
+  descripcion: "Encargada del desarrollo Frontend, trabajando en la estructura, diseño e implementación de la interfaz de usuario para lograr una experiencia intuitiva y funcional.",
   avatar: "💻"
 });
 

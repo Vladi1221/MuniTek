@@ -1,4 +1,7 @@
-# Grupo 00 · Nombre del Equipo
+# MuniTek
+Gestor de datos para Municipios
+
+## Grupo 00 · Nombre del Equipo
 
 Breve descripción del equipo y del proyecto integrador que están desarrollando.
 
